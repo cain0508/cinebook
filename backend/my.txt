@@ -1,0 +1,35 @@
+movie-ticket-booking/
+│── backend/
+│   │── node_modules/
+│   │── package.json
+│   │── package-lock.json
+│   │── .env
+│   │── server.js
+│   │
+│   ├── config/
+│   │     └── db.js
+│   │
+│   ├── routes/
+│   │     ├── userRoutes.js
+│   │     ├── movieRoutes.js
+│   │     ├── reservationRoutes.js
+│   │     ├── transactionRoutes.js
+│   │
+│   ├── controllers/
+│   │     ├── userController.js
+│   │     ├── movieController.js
+│   │     ├── reservationController.js
+│   │     ├── transactionController.js
+│   │
+│   ├── middleware/
+│   │     ├── auth.js
+│   │     ├── errorHandler.js
+│   │
+│   ├── utils/
+│   │     └── helpers.js
+│   │
+│   └── logs/
+│
+│── frontend/
+│── database.sql
+│── README.md
